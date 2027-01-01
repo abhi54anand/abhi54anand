@@ -1,3 +1,5 @@
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:a78bfa&height=200&section=header&text=Hi,%20I'm%20Abhinav%20Anand%&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Backend%20Engineering&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="header"/>
 
 <p align="center">
@@ -6,7 +8,7 @@
   </a>
 </p>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abhianand54"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
